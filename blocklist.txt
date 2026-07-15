@@ -5,3 +5,4 @@
 ||huggingface.co^
 ||manganato.gg^
 ||mangadex.org^
+||download-chromium.appspot.com^
