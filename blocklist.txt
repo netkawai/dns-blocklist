@@ -15,4 +15,14 @@
 ||f-droid.org^
 ||hentai.tv^
 ||manganato.gg^
+||muryou-aigazou.com^
+||newstisiki.com^
+||outbrain.com^
+||perchance.org^
+||scam1.fun^
+||spotify.com^
+||stablediffusion.fr^
+||stablediffusion3.net^
+||temu.com^
+
 
