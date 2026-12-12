@@ -24,5 +24,11 @@
 ||stablediffusion.fr^
 ||stablediffusion3.net^
 ||temu.com^
+||tenmanga.com^
+||tokyotopless.com^
+||vheer.com^
+||video.fc2.com^
+||web-ace.jp^
+||yahoo.co.jp^
 
 
